@@ -200,7 +200,7 @@
     "internal-ip": "^7.0.0",
     "jsdom": "^20.0.0",
     "localstorage-memory": "^1.0.3",
-    "mediasoup-client": "^3.6.54",
+    "mediasoup-client": "^3.27.2",
     "mini-css-extract-plugin": "^2.6.1",
     "node-fetch": "^2.6.7",
     "npm-scripts-info": "0.3.9",
