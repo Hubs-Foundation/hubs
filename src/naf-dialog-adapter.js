@@ -756,6 +756,7 @@ export class DialogAdapter extends EventEmitter {
             // stopTracks = false because otherwise the track will end during a temporary disconnect
             this._micProducer = await this._sendTransport.produce({
               track,
+              encodings: [{ active: true }],
               pause: !this._micShouldBeEnabled,
               stopTracks: false,
               codecOptions: { opusStereo: false, opusDtx: true },
